@@ -76,7 +76,7 @@ Veredicto = **peor de los 5 criterios**. Un solo NO-GO → la pregunta no pasa (
 | **zotero** | Guardar el corpus de la exploración (colección por exploración) |
 | **github** | Versionado del scoping (esta etapa también es trazable) |
 
-Stats / viz se hacen con Python (matplotlib + plotly), no MCP.
+Stats / viz se hacen con Python (matplotlib + plotly), no MCP. Venv local en `.venv/` con `matplotlib`, `plotly`, `pandas`, `pyyaml` ya instalados. Reproducible con `pip install -r requirements.txt`.
 
 ## Convención de nombres
 

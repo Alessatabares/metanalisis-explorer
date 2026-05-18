@@ -5,12 +5,12 @@ description: Paso 4 del scoping. Genera visualizaciones del landscape — PNG es
 
 # /scope-viz
 
-Genera **5 visualizaciones** a partir de `01-landscape.md` y `02-axes.yaml`. Todo se hace con Python — usa el `.venv` de `metanalisis-optimization` (mismo entorno).
+Genera **5 visualizaciones** a partir de `01-landscape.md` y `02-axes.yaml`. Todo se hace con Python — usa el `.venv` local del repo (`/home/alessa/projects/metanalisis-explorer/.venv/bin/python`).
 
 ## Pre-condición
 
 - `01-landscape.md` y `02-axes.yaml` deben existir y estar llenos.
-- Python venv con matplotlib, plotly, pandas, pyyaml disponible.
+- Python venv con matplotlib, plotly, pandas, pyyaml disponible en `.venv/`.
 
 ## Outputs
 
