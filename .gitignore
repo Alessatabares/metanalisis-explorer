@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Outputs temporales de viz que no queremos commitear
+04-viz/_scratch/
+*.tmp.png
+*.tmp.html
+
+# Credenciales (paranoia)
+.env
+*.key
+credentials.json
